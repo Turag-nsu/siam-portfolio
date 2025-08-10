@@ -1,0 +1,12 @@
+<!-- This is a placeholder for profile image -->
+<svg width="320" height="320" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="320" fill="url(#gradient)"/>
+  <circle cx="160" cy="130" r="40" fill="white" opacity="0.8"/>
+  <path d="M120 220C120 195 137 175 160 175C183 175 200 195 200 220V240H120V220Z" fill="white" opacity="0.8"/>
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6"/>
+      <stop offset="100%" style="stop-color:#8B5CF6"/>
+    </linearGradient>
+  </defs>
+</svg>
